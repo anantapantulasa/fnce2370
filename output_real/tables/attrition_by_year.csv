@@ -1,0 +1,320 @@
+year,step,options,calls,stocks
+1996,"selected in SQL (shortest maturity > 30d, closest ATM)",17456,11262,1980
+1996,linked to CRSP permno,16918,10984,1922
+1996,common stock (share code 10/11),15770,10236,1783
+1996,no ex-dividend date before expiry,11442,7466,1614
+1996,"volume>0, bid>0, bid<ask, mid>=1/8",11442,7466,1614
+1996,no-arbitrage bounds,11428,7453,1613
+1996,"moneyness S/K in [0.8, 1.2]",11428,7453,1613
+1996,implied vol available,11416,7450,1612
+1996,majority maturity of the month = CAO-HAN SAMPLE,9312,6185,1547
+1996,  Zhan only: CRSP price >= $5,9253,6137,1540
+1996,  Zhan only: both call and put = ZHAN SAMPLE,4908,2454,777
+1997,"selected in SQL (shortest maturity > 30d, closest ATM)",21203,13822,2404
+1997,linked to CRSP permno,20647,13536,2335
+1997,common stock (share code 10/11),19041,12510,2133
+1997,no ex-dividend date before expiry,14058,9291,1944
+1997,"volume>0, bid>0, bid<ask, mid>=1/8",14058,9291,1944
+1997,no-arbitrage bounds,14042,9276,1943
+1997,"moneyness S/K in [0.8, 1.2]",14042,9276,1943
+1997,implied vol available,14023,9274,1943
+1997,majority maturity of the month = CAO-HAN SAMPLE,11551,7787,1865
+1997,  Zhan only: CRSP price >= $5,11459,7710,1852
+1997,  Zhan only: both call and put = ZHAN SAMPLE,5872,2936,953
+1998,"selected in SQL (shortest maturity > 30d, closest ATM)",23977,15202,2699
+1998,linked to CRSP permno,23332,14863,2627
+1998,common stock (share code 10/11),21226,13557,2366
+1998,no ex-dividend date before expiry,15747,10158,2182
+1998,"volume>0, bid>0, bid<ask, mid>=1/8",15747,10158,2182
+1998,no-arbitrage bounds,15730,10144,2178
+1998,"moneyness S/K in [0.8, 1.2]",15730,10144,2178
+1998,implied vol available,15709,10143,2177
+1998,majority maturity of the month = CAO-HAN SAMPLE,12937,8482,2095
+1998,  Zhan only: CRSP price >= $5,12764,8349,2077
+1998,  Zhan only: both call and put = ZHAN SAMPLE,6832,3416,1049
+1999,"selected in SQL (shortest maturity > 30d, closest ATM)",24489,15750,2788
+1999,linked to CRSP permno,23846,15412,2712
+1999,common stock (share code 10/11),21725,14047,2437
+1999,no ex-dividend date before expiry,16627,10877,2253
+1999,"volume>0, bid>0, bid<ask, mid>=1/8",16627,10877,2253
+1999,no-arbitrage bounds,16609,10861,2251
+1999,"moneyness S/K in [0.8, 1.2]",16609,10861,2251
+1999,implied vol available,16596,10858,2249
+1999,majority maturity of the month = CAO-HAN SAMPLE,13976,9240,2156
+1999,  Zhan only: CRSP price >= $5,13824,9119,2135
+1999,  Zhan only: both call and put = ZHAN SAMPLE,7606,3803,1161
+2000,"selected in SQL (shortest maturity > 30d, closest ATM)",26131,16394,2638
+2000,linked to CRSP permno,25555,16101,2564
+2000,common stock (share code 10/11),23181,14631,2280
+2000,no ex-dividend date before expiry,18461,11746,2182
+2000,"volume>0, bid>0, bid<ask, mid>=1/8",18461,11746,2182
+2000,no-arbitrage bounds,18446,11734,2181
+2000,"moneyness S/K in [0.8, 1.2]",18446,11734,2181
+2000,implied vol available,18436,11730,2179
+2000,majority maturity of the month = CAO-HAN SAMPLE,15707,10222,2103
+2000,  Zhan only: CRSP price >= $5,15524,10086,2074
+2000,  Zhan only: both call and put = ZHAN SAMPLE,9164,4582,1271
+2001,"selected in SQL (shortest maturity > 30d, closest ATM)",23641,14591,2375
+2001,linked to CRSP permno,23101,14314,2306
+2001,common stock (share code 10/11),20744,12869,2024
+2001,no ex-dividend date before expiry,16219,10124,1951
+2001,"volume>0, bid>0, bid<ask, mid>=1/8",16219,10124,1951
+2001,no-arbitrage bounds,16191,10102,1948
+2001,"moneyness S/K in [0.8, 1.2]",16191,10102,1948
+2001,implied vol available,16184,10101,1947
+2001,majority maturity of the month = CAO-HAN SAMPLE,13702,8668,1861
+2001,  Zhan only: CRSP price >= $5,13500,8522,1840
+2001,  Zhan only: both call and put = ZHAN SAMPLE,8156,4078,1166
+2002,"selected in SQL (shortest maturity > 30d, closest ATM)",22633,13481,2274
+2002,linked to CRSP permno,22075,13192,2204
+2002,common stock (share code 10/11),19319,11566,1906
+2002,no ex-dividend date before expiry,14672,8863,1813
+2002,"volume>0, bid>0, bid<ask, mid>=1/8",14672,8863,1813
+2002,no-arbitrage bounds,14665,8857,1813
+2002,"moneyness S/K in [0.8, 1.2]",14665,8857,1813
+2002,implied vol available,14661,8856,1812
+2002,majority maturity of the month = CAO-HAN SAMPLE,12293,7503,1738
+2002,  Zhan only: CRSP price >= $5,11957,7269,1709
+2002,  Zhan only: both call and put = ZHAN SAMPLE,7400,3700,1030
+2003,"selected in SQL (shortest maturity > 30d, closest ATM)",24548,14608,2248
+2003,linked to CRSP permno,24009,14326,2179
+2003,common stock (share code 10/11),20635,12315,1852
+2003,no ex-dividend date before expiry,15528,9317,1756
+2003,"volume>0, bid>0, bid<ask, mid>=1/8",15528,9317,1756
+2003,no-arbitrage bounds,15521,9316,1755
+2003,"moneyness S/K in [0.8, 1.2]",15521,9316,1755
+2003,implied vol available,15513,9312,1755
+2003,majority maturity of the month = CAO-HAN SAMPLE,13079,7836,1687
+2003,  Zhan only: CRSP price >= $5,12754,7606,1641
+2003,  Zhan only: both call and put = ZHAN SAMPLE,8560,4280,1081
+2004,"selected in SQL (shortest maturity > 30d, closest ATM)",29008,17074,2486
+2004,linked to CRSP permno,28404,16749,2410
+2004,common stock (share code 10/11),23678,13992,2006
+2004,no ex-dividend date before expiry,17750,10568,1920
+2004,"volume>0, bid>0, bid<ask, mid>=1/8",17750,10568,1920
+2004,no-arbitrage bounds,17730,10554,1920
+2004,"moneyness S/K in [0.8, 1.2]",17730,10554,1920
+2004,implied vol available,17719,10552,1918
+2004,majority maturity of the month = CAO-HAN SAMPLE,14892,8934,1860
+2004,  Zhan only: CRSP price >= $5,14538,8709,1822
+2004,  Zhan only: both call and put = ZHAN SAMPLE,9810,4905,1214
+2005,"selected in SQL (shortest maturity > 30d, closest ATM)",33095,18878,2644
+2005,linked to CRSP permno,32372,18497,2560
+2005,common stock (share code 10/11),26625,15215,2086
+2005,no ex-dividend date before expiry,19588,11396,1992
+2005,"volume>0, bid>0, bid<ask, mid>=1/8",19588,11396,1992
+2005,no-arbitrage bounds,19571,11380,1990
+2005,"moneyness S/K in [0.8, 1.2]",19571,11380,1990
+2005,implied vol available,19517,11361,1987
+2005,majority maturity of the month = CAO-HAN SAMPLE,16403,9617,1920
+2005,  Zhan only: CRSP price >= $5,16053,9380,1877
+2005,  Zhan only: both call and put = ZHAN SAMPLE,11352,5676,1339
+2006,"selected in SQL (shortest maturity > 30d, closest ATM)",37685,21396,2893
+2006,linked to CRSP permno,36959,21014,2826
+2006,common stock (share code 10/11),29784,16848,2235
+2006,no ex-dividend date before expiry,22196,12695,2142
+2006,"volume>0, bid>0, bid<ask, mid>=1/8",22196,12695,2142
+2006,no-arbitrage bounds,22129,12629,2131
+2006,"moneyness S/K in [0.8, 1.2]",22129,12629,2131
+2006,implied vol available,22089,12626,2131
+2006,majority maturity of the month = CAO-HAN SAMPLE,18798,10791,2062
+2006,  Zhan only: CRSP price >= $5,18405,10540,2014
+2006,  Zhan only: both call and put = ZHAN SAMPLE,13548,6774,1491
+2007,"selected in SQL (shortest maturity > 30d, closest ATM)",42762,23678,3184
+2007,linked to CRSP permno,41993,23281,3110
+2007,common stock (share code 10/11),32564,17952,2343
+2007,no ex-dividend date before expiry,24159,13481,2272
+2007,"volume>0, bid>0, bid<ask, mid>=1/8",24159,13481,2272
+2007,no-arbitrage bounds,24104,13426,2267
+2007,"moneyness S/K in [0.8, 1.2]",24104,13426,2267
+2007,implied vol available,24044,13416,2263
+2007,majority maturity of the month = CAO-HAN SAMPLE,20544,11514,2196
+2007,  Zhan only: CRSP price >= $5,20180,11284,2130
+2007,  Zhan only: both call and put = ZHAN SAMPLE,15086,7543,1620
+2008,"selected in SQL (shortest maturity > 30d, closest ATM)",40070,21953,3142
+2008,linked to CRSP permno,39312,21548,3063
+2008,common stock (share code 10/11),28955,15801,2249
+2008,no ex-dividend date before expiry,21123,11649,2158
+2008,"volume>0, bid>0, bid<ask, mid>=1/8",21123,11649,2158
+2008,no-arbitrage bounds,21111,11640,2156
+2008,"moneyness S/K in [0.8, 1.2]",21111,11640,2156
+2008,implied vol available,21085,11636,2155
+2008,majority maturity of the month = CAO-HAN SAMPLE,18179,10109,2066
+2008,  Zhan only: CRSP price >= $5,17618,9737,1980
+2008,  Zhan only: both call and put = ZHAN SAMPLE,13030,6515,1488
+2009,"selected in SQL (shortest maturity > 30d, closest ATM)",39237,21385,3074
+2009,linked to CRSP permno,38625,21074,3001
+2009,common stock (share code 10/11),27173,14779,2144
+2009,no ex-dividend date before expiry,20034,11000,2064
+2009,"volume>0, bid>0, bid<ask, mid>=1/8",20034,11000,2064
+2009,no-arbitrage bounds,20026,10996,2064
+2009,"moneyness S/K in [0.8, 1.2]",20026,10996,2064
+2009,implied vol available,20009,10990,2062
+2009,majority maturity of the month = CAO-HAN SAMPLE,17605,9636,1993
+2009,  Zhan only: CRSP price >= $5,16604,9033,1878
+2009,  Zhan only: both call and put = ZHAN SAMPLE,12576,6288,1400
+2010,"selected in SQL (shortest maturity > 30d, closest ATM)",41088,22472,3222
+2010,linked to CRSP permno,40404,22109,3150
+2010,common stock (share code 10/11),27843,15229,2181
+2010,no ex-dividend date before expiry,20481,11322,2092
+2010,"volume>0, bid>0, bid<ask, mid>=1/8",20481,11322,2092
+2010,no-arbitrage bounds,20460,11317,2092
+2010,"moneyness S/K in [0.8, 1.2]",20460,11317,2092
+2010,implied vol available,20441,11308,2091
+2010,majority maturity of the month = CAO-HAN SAMPLE,17722,9803,2015
+2010,  Zhan only: CRSP price >= $5,16963,9315,1914
+2010,  Zhan only: both call and put = ZHAN SAMPLE,12610,6305,1383
+2011,"selected in SQL (shortest maturity > 30d, closest ATM)",43537,24125,3412
+2011,linked to CRSP permno,42800,23723,3341
+2011,common stock (share code 10/11),28993,16160,2270
+2011,no ex-dividend date before expiry,21351,12043,2148
+2011,"volume>0, bid>0, bid<ask, mid>=1/8",21351,12043,2148
+2011,no-arbitrage bounds,21323,12031,2144
+2011,"moneyness S/K in [0.8, 1.2]",21323,12031,2144
+2011,implied vol available,21283,12009,2139
+2011,majority maturity of the month = CAO-HAN SAMPLE,18602,10505,2056
+2011,  Zhan only: CRSP price >= $5,17567,9858,1950
+2011,  Zhan only: both call and put = ZHAN SAMPLE,13320,6660,1413
+2012,"selected in SQL (shortest maturity > 30d, closest ATM)",39248,21530,3277
+2012,linked to CRSP permno,38680,21237,3222
+2012,common stock (share code 10/11),26352,14474,2177
+2012,no ex-dividend date before expiry,18892,10485,2040
+2012,"volume>0, bid>0, bid<ask, mid>=1/8",18892,10485,2040
+2012,no-arbitrage bounds,18873,10480,2039
+2012,"moneyness S/K in [0.8, 1.2]",18873,10480,2039
+2012,implied vol available,18849,10468,2034
+2012,majority maturity of the month = CAO-HAN SAMPLE,16535,9117,1933
+2012,  Zhan only: CRSP price >= $5,15474,8463,1791
+2012,  Zhan only: both call and put = ZHAN SAMPLE,11980,5990,1293
+2013,"selected in SQL (shortest maturity > 30d, closest ATM)",43013,23428,3599
+2013,linked to CRSP permno,42471,23152,3547
+2013,common stock (share code 10/11),28664,15700,2348
+2013,no ex-dividend date before expiry,20627,11410,2199
+2013,"volume>0, bid>0, bid<ask, mid>=1/8",20627,11410,2199
+2013,no-arbitrage bounds,20595,11389,2195
+2013,"moneyness S/K in [0.8, 1.2]",20595,11389,2195
+2013,implied vol available,20576,11384,2189
+2013,majority maturity of the month = CAO-HAN SAMPLE,18086,9930,2087
+2013,  Zhan only: CRSP price >= $5,17048,9311,1963
+2013,  Zhan only: both call and put = ZHAN SAMPLE,13060,6530,1363
+2014,"selected in SQL (shortest maturity > 30d, closest ATM)",46568,25247,3863
+2014,linked to CRSP permno,45976,24948,3807
+2014,common stock (share code 10/11),30905,16866,2474
+2014,no ex-dividend date before expiry,21950,12097,2307
+2014,"volume>0, bid>0, bid<ask, mid>=1/8",21950,12097,2307
+2014,no-arbitrage bounds,21915,12080,2304
+2014,"moneyness S/K in [0.8, 1.2]",21915,12080,2304
+2014,implied vol available,21897,12069,2303
+2014,majority maturity of the month = CAO-HAN SAMPLE,18941,10349,2215
+2014,  Zhan only: CRSP price >= $5,17971,9762,2088
+2014,  Zhan only: both call and put = ZHAN SAMPLE,13670,6835,1501
+2015,"selected in SQL (shortest maturity > 30d, closest ATM)",44051,23788,3838
+2015,linked to CRSP permno,43497,23501,3781
+2015,common stock (share code 10/11),29468,16044,2460
+2015,no ex-dividend date before expiry,20785,11478,2294
+2015,"volume>0, bid>0, bid<ask, mid>=1/8",20785,11478,2294
+2015,no-arbitrage bounds,20744,11458,2288
+2015,"moneyness S/K in [0.8, 1.2]",20744,11458,2288
+2015,implied vol available,20710,11440,2283
+2015,majority maturity of the month = CAO-HAN SAMPLE,17744,9776,2163
+2015,  Zhan only: CRSP price >= $5,16941,9281,2040
+2015,  Zhan only: both call and put = ZHAN SAMPLE,12590,6295,1465
+2016,"selected in SQL (shortest maturity > 30d, closest ATM)",42840,23555,3816
+2016,linked to CRSP permno,42282,23259,3760
+2016,common stock (share code 10/11),27967,15417,2424
+2016,no ex-dividend date before expiry,19424,10859,2259
+2016,"volume>0, bid>0, bid<ask, mid>=1/8",19424,10859,2259
+2016,no-arbitrage bounds,19375,10833,2252
+2016,"moneyness S/K in [0.8, 1.2]",19375,10833,2252
+2016,implied vol available,19342,10811,2246
+2016,majority maturity of the month = CAO-HAN SAMPLE,16798,9336,2121
+2016,  Zhan only: CRSP price >= $5,16068,8902,2011
+2016,  Zhan only: both call and put = ZHAN SAMPLE,11822,5911,1381
+2017,"selected in SQL (shortest maturity > 30d, closest ATM)",46153,25361,3814
+2017,linked to CRSP permno,45615,25081,3767
+2017,common stock (share code 10/11),30413,16786,2421
+2017,no ex-dividend date before expiry,21506,11977,2286
+2017,"volume>0, bid>0, bid<ask, mid>=1/8",21506,11977,2286
+2017,no-arbitrage bounds,21460,11960,2285
+2017,"moneyness S/K in [0.8, 1.2]",21460,11960,2285
+2017,implied vol available,21425,11937,2284
+2017,majority maturity of the month = CAO-HAN SAMPLE,18776,10378,2188
+2017,  Zhan only: CRSP price >= $5,17973,9879,2075
+2017,  Zhan only: both call and put = ZHAN SAMPLE,13668,6834,1481
+2018,"selected in SQL (shortest maturity > 30d, closest ATM)",48954,26900,3880
+2018,linked to CRSP permno,48482,26641,3828
+2018,common stock (share code 10/11),32215,17748,2447
+2018,no ex-dividend date before expiry,22890,12763,2321
+2018,"volume>0, bid>0, bid<ask, mid>=1/8",22890,12763,2321
+2018,no-arbitrage bounds,22855,12739,2319
+2018,"moneyness S/K in [0.8, 1.2]",22855,12739,2319
+2018,implied vol available,22780,12700,2315
+2018,majority maturity of the month = CAO-HAN SAMPLE,20231,11210,2249
+2018,  Zhan only: CRSP price >= $5,19178,10571,2125
+2018,  Zhan only: both call and put = ZHAN SAMPLE,14812,7406,1586
+2019,"selected in SQL (shortest maturity > 30d, closest ATM)",48813,26911,3861
+2019,linked to CRSP permno,48347,26664,3819
+2019,common stock (share code 10/11),32003,17710,2453
+2019,no ex-dividend date before expiry,22702,12678,2320
+2019,"volume>0, bid>0, bid<ask, mid>=1/8",22702,12678,2320
+2019,no-arbitrage bounds,22669,12655,2315
+2019,"moneyness S/K in [0.8, 1.2]",22669,12655,2315
+2019,implied vol available,22633,12641,2309
+2019,majority maturity of the month = CAO-HAN SAMPLE,20225,11261,2245
+2019,  Zhan only: CRSP price >= $5,19026,10521,2085
+2019,  Zhan only: both call and put = ZHAN SAMPLE,14622,7311,1552
+2020,"selected in SQL (shortest maturity > 30d, closest ATM)",54240,29917,4179
+2020,linked to CRSP permno,53757,29657,4136
+2020,common stock (share code 10/11),34535,19231,2613
+2020,no ex-dividend date before expiry,26219,14760,2490
+2020,"volume>0, bid>0, bid<ask, mid>=1/8",26219,14760,2490
+2020,no-arbitrage bounds,26181,14735,2485
+2020,"moneyness S/K in [0.8, 1.2]",26181,14735,2485
+2020,implied vol available,26036,14656,2478
+2020,majority maturity of the month = CAO-HAN SAMPLE,23713,13287,2429
+2020,  Zhan only: CRSP price >= $5,21874,12132,2234
+2020,  Zhan only: both call and put = ZHAN SAMPLE,17200,8600,1753
+2021,"selected in SQL (shortest maturity > 30d, closest ATM)",68775,38161,5123
+2021,linked to CRSP permno,68249,37870,5080
+2021,common stock (share code 10/11),44120,24538,3180
+2021,no ex-dividend date before expiry,34588,19329,3055
+2021,"volume>0, bid>0, bid<ask, mid>=1/8",34588,19329,3055
+2021,no-arbitrage bounds,34560,19320,3053
+2021,"moneyness S/K in [0.8, 1.2]",34560,19320,3053
+2021,implied vol available,34435,19249,3049
+2021,majority maturity of the month = CAO-HAN SAMPLE,31631,17639,2996
+2021,  Zhan only: CRSP price >= $5,29067,16042,2784
+2021,  Zhan only: both call and put = ZHAN SAMPLE,23430,11715,2208
+2022,"selected in SQL (shortest maturity > 30d, closest ATM)",59986,32501,5014
+2022,linked to CRSP permno,59431,32190,4970
+2022,common stock (share code 10/11),37251,20216,3019
+2022,no ex-dividend date before expiry,28009,15338,2887
+2022,"volume>0, bid>0, bid<ask, mid>=1/8",28009,15338,2887
+2022,no-arbitrage bounds,27965,15321,2879
+2022,"moneyness S/K in [0.8, 1.2]",27965,15321,2879
+2022,implied vol available,27816,15252,2869
+2022,majority maturity of the month = CAO-HAN SAMPLE,24980,13635,2761
+2022,  Zhan only: CRSP price >= $5,22328,12011,2443
+2022,  Zhan only: both call and put = ZHAN SAMPLE,17528,8764,1775
+2023,"selected in SQL (shortest maturity > 30d, closest ATM)",57684,31995,4706
+2023,linked to CRSP permno,57264,31774,4664
+2023,common stock (share code 10/11),36094,19993,2845
+2023,no ex-dividend date before expiry,26717,14988,2700
+2023,"volume>0, bid>0, bid<ask, mid>=1/8",26717,14988,2700
+2023,no-arbitrage bounds,26662,14952,2693
+2023,"moneyness S/K in [0.8, 1.2]",26662,14952,2693
+2023,implied vol available,26572,14907,2682
+2023,majority maturity of the month = CAO-HAN SAMPLE,23965,13396,2600
+2023,  Zhan only: CRSP price >= $5,21566,11902,2273
+2023,  Zhan only: both call and put = ZHAN SAMPLE,17096,8548,1668
+2024,"selected in SQL (shortest maturity > 30d, closest ATM)",57014,31707,4651
+2024,linked to CRSP permno,56665,31526,4620
+2024,common stock (share code 10/11),35773,19838,2750
+2024,no ex-dividend date before expiry,26024,14609,2603
+2024,"volume>0, bid>0, bid<ask, mid>=1/8",26024,14609,2603
+2024,no-arbitrage bounds,25968,14567,2595
+2024,"moneyness S/K in [0.8, 1.2]",25968,14567,2595
+2024,implied vol available,25761,14452,2574
+2024,majority maturity of the month = CAO-HAN SAMPLE,23173,12901,2494
+2024,  Zhan only: CRSP price >= $5,20943,11528,2208
+2024,  Zhan only: both call and put = ZHAN SAMPLE,16696,8348,1662

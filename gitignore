@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# WRDS data is licensed: never commit raw pulls or derived panels
+data/
+*.parquet
+
+# Synthetic test outputs (regenerate with: python run_all.py --synthetic)
+output_synth*/
+output_synthna*/
